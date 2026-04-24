@@ -1,0 +1,94 @@
+*{ box-sizing: border-box; margin: 0; padding: 0; }
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+header{
+    background: #0b1f33;
+    color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+nav a:hover{ text-decoration: underline; }
+
+#hero{
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("media/hero.jpg") center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+button{
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    background: #4b2e83;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover{ background: #371f61; }
+
+section h2{
+   
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.grid{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card{
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 320px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    text-align: center;
+}
+
+footer{
+    background: #0b1f33;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#contacto{
+    text-align: center;
+}
